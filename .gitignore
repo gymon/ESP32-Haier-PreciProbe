@@ -1,0 +1,12 @@
+*.apk
+*.xapk
+*.apks
+*.pcap
+*.pcapng
+work/
+__pycache__/
+.env
+jadx/
+candidates.json
+ai-report.json
+index.json
